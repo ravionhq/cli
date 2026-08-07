@@ -9,7 +9,7 @@ This repository hosts release artifacts only — it contains no source code.
 ### Shell script (macOS / Linux)
 
 ```sh
-curl -fsSL https://github.com/flightcontrolhq/cli/releases/latest/download/install.sh | sh
+curl -fsSL https://github.com/ravionhq/cli/releases/latest/download/install.sh | sh
 ```
 
 Options via environment variables:
@@ -20,7 +20,7 @@ Options via environment variables:
 ### Homebrew
 
 ```sh
-brew install flightcontrolhq/tap/ravion
+brew install ravionhq/tap/ravion
 ```
 
 ## Verify
